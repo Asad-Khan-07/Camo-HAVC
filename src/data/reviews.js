@@ -104,5 +104,17 @@ export const galleryPhotos = [
     src: "/real_6_minisplit.png",
     alt: "Guardian Condenser",
     caption: "Energy-Efficient Installations"
+  },
+  {
+    id: 11,
+    src: "/real_11_trane_commercial.png",
+    alt: "Trane Commercial Unit",
+    caption: "Trane Commercial HVAC Systems"
+  },
+  {
+    id: 12,
+    src: "/real_12_commercial_compressors.png",
+    alt: "Commercial Compressors",
+    caption: "Industrial-Grade Compressor Systems"
   }
 ];

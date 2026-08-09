@@ -29,11 +29,11 @@ export default function PhotoGallery() {
         </FadeUp>
 
         {/* Gallery Grid */}
-        <StaggerContainer className="grid grid-cols-2 md:grid-cols-3 gap-4">
+        <StaggerContainer className="grid grid-cols-2 md:grid-cols-3 gap-4 auto-rows-[200px] md:auto-rows-[240px]">
           {galleryPhotos.map((photo, index) => (
             <StaggerItem key={photo.id}>
               <div
-                className={`relative group cursor-pointer overflow-hidden ${
+                className={`relative group cursor-pointer overflow-hidden h-full ${
                   index === 0 ? 'md:col-span-2 md:row-span-2' : ''
                 }`}
                 style={{ clipPath: 'polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px))' }}
@@ -44,7 +44,6 @@ export default function PhotoGallery() {
                   src={photo.src}
                   alt={photo.alt}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                  style={{ minHeight: index === 0 ? '350px' : '180px' }}
                 />
                 {/* Overlay */}
                 <div className="absolute inset-0 bg-camo-black/0 group-hover:bg-camo-black/60 transition-all duration-300 flex items-center justify-center">
