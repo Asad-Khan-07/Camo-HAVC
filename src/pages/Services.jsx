@@ -9,7 +9,7 @@ const services = [
     title: 'Residential HVAC',
     tagline: 'Your home comfort is our mission',
     description: 'We service all residential HVAC systems in the Greater Houston area — from quick repairs to complete system installations. Whether your AC quit in the middle of a Texas summer or your heater stopped working, we respond fast and fix it right.',
-    image: '/real_8_lennox.png',
+    image: '/real_9_rooftop.png',
     link: '/services/residential',
     items: [
       { name: 'AC Repair & Diagnostics', desc: 'Fast, accurate diagnosis and repair for all AC makes and models.' },
@@ -26,7 +26,7 @@ const services = [
     title: 'Commercial HVAC',
     tagline: 'Keeping your business comfortable & productive',
     description: 'From small offices to large commercial properties, we provide comprehensive HVAC solutions built for business. Our commercial team handles complex systems, multi-unit properties, and rooftop equipment with the same honesty we bring to every job.',
-    image: '/real_9_rooftop.png',
+    image: '/real_8_lennox.png',
     link: '/services/commercial',
     items: [
       { name: 'Commercial Repairs', desc: 'Minimize downtime with fast, effective commercial HVAC repairs.' },

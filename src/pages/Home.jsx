@@ -12,7 +12,7 @@ const services = [
     title: 'Residential HVAC',
     description: 'Keep your home comfortable year-round with our expert repair, maintenance, and installation services.',
     features: ['AC Repair & Installation', 'Heating Systems', 'Mini-Split Systems', 'Emergency Service'],
-    image: '/real_8_lennox.png',
+    image: '/real_9_rooftop.png',
   },
   {
     id: 'commercial',
@@ -20,7 +20,7 @@ const services = [
     title: 'Commercial HVAC',
     description: 'Reliable climate control solutions designed for businesses of all sizes to ensure optimal operations.',
     features: ['Rooftop Equipment', 'Multi-Unit Properties', 'Preventive Contracts', 'Emergency Response'],
-    image: '/real_9_rooftop.png',
+    image: '/real_8_lennox.png',
   },
   {
     id: 'maintenance',
