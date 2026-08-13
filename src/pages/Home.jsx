@@ -28,7 +28,7 @@ const services = [
     title: 'Maintenance Plans',
     description: 'Preventative care to extend the life of your equipment and catch problems before they become costly.',
     features: ['Seasonal Tune-Ups', 'Filter Replacement', 'Priority Scheduling', 'Discounted Repairs'],
-    image: '/real_7_multiminisplit.png',
+    image: 'public/Maintenance.png',
   },
 ]
 
