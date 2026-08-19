@@ -79,6 +79,19 @@ export default function Footer() {
                 </li>
               ))}
             </ul>
+
+            <h3 className="font-heading text-camo-gold tracking-widest uppercase text-sm mb-4 mt-8">Service Areas</h3>
+            <ul className="space-y-3">
+              <li>
+                <Link
+                  to="/ac-repair-beasley-tx"
+                  className="text-camo-cream/60 hover:text-camo-gold transition-colors text-sm flex items-center gap-1"
+                >
+                  <ChevronRight className="w-4 h-4 text-camo-gold/60" />
+                  AC Repair Beasley TX
+                </Link>
+              </li>
+            </ul>
           </StaggerItem>
 
           {/* Contact Info */}
