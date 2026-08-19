@@ -29,6 +29,7 @@ export default function Navbar() {
     { to: '/', label: 'Home' },
     { to: '/about', label: 'About Us' },
     { to: '/services', label: 'Services', hasDropdown: true },
+    { to: '/ac-repair-beasley-tx', label: 'AC Repair ' },
     { to: '/contact', label: 'Contact' },
   ]
 
